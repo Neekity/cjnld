@@ -1,0 +1,12 @@
+interface LoadingProps {
+  readonly message?: string
+}
+
+export function Loading({ message = 'Loading...' }: LoadingProps) {
+  return (
+    <div className="loading-container">
+      <div className="loading-spinner" />
+      <p className="loading-message">{message}</p>
+    </div>
+  )
+}
